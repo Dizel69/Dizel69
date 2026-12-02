@@ -1,137 +1,66 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4500&pause=2500&color=2F81F7&center=true&vCenter=true&width=720&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+Dizel;%D0%94%D0%B5%D0%B2%D0%BE%D0%BF%D1%81+%C2%B7+Python+%C2%B7+Go+%C2%B7+ML;%D0%98%D0%BD%D1%84%D1%80%D0%B0+%D0%BA%D0%B0%D0%BA+%D0%BA%D0%BE%D0%B4+%D0%B8+%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3" alt="Typing SVG" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img src="assets/terminal-light.svg" alt="Терминал: whoami — Dizel, DevOps &amp; Infrastructure Engineer, магистратура ТвГУ, Россия" width="100%"></picture>
 </p>
 
+Привет! Я **DevOps & Infrastructure Engineer**: автоматизирую инфраструктуру, настраиваю мониторинг, пишу сервисы на Python/Go и применяю ML там, где он реально полезен. Сейчас учусь в магистратуре ТвГУ.
+
+Самое быстрое место, где меня найти: [Telegram](https://t.me/Denis69r) и [ВКонтакте](https://vk.com/dizel69l).
+
+---
+
+### Инфраструктура
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dizel69&label=Profile%20views&color=2F81F7&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/badge/ТвГУ-магистратура-2F81F7?style=flat" alt="TvSU" />
-  <img src="https://img.shields.io/badge/фокус-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="k8s" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/vps-dark.svg"><img src="assets/vps-light.svg" alt="Личный VPS и инфраструктура: Linux, Docker, Nginx, сервисы, мониторинг, автоматизация" width="100%"></picture>
 </p>
 
 ---
 
-### Обо мне
+### Проекты
 
-DevOps-инженер и разработчик: автоматизирую инфраструктуру, пишу сервисы на **Python/Go**, применяю **ML** там, где это даёт пользу в проде.  
-Сейчас в магистратуре ТвГУ — делаю ВКР по прогнозированию аномалий в мониторинге. До этого защитил бакалаврский диплом по банковскому скорингу.
+<p align="center">
+  <a href="https://github.com/Dizel69/microservice-anomaly-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-microservice-anomaly-monitor-dark.svg"><img src="assets/tile-microservice-anomaly-monitor-light.svg" alt="microservice-anomaly-monitor — ML-мониторинг микросервисов" width="49%"></picture></a>
+  <a href="https://github.com/Dizel69/University_Telegram_Sheduler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-University_Telegram_Sheduler-dark.svg"><img src="assets/tile-University_Telegram_Sheduler-light.svg" alt="University_Telegram_Sheduler — Telegram-бот расписания и домашки" width="49%"></picture></a>
+</p>
 
-**Что умею на практике:** IaC (Terraform, Ansible), контейнеры и оркестрация, мониторинг (Zabbix / Prometheus / Grafana), микросервисы, CI/CD, классический ML и чуть железа на ESP32.
+<p align="center">
+  <a href="https://github.com/Dizel69/ansible-zabbix-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ansible-zabbix-agent-dark.svg"><img src="assets/tile-ansible-zabbix-agent-light.svg" alt="ansible-zabbix-agent — установка Zabbix Agent через Ansible" width="49%"></picture></a>
+  <a href="https://github.com/Dizel69/Gym"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-Gym-dark.svg"><img src="assets/tile-Gym-light.svg" alt="Gym — self-hosted трекер тренировок" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dizel69/Homemade_Plant_Humidity_Sensor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-Homemade_Plant_Humidity_Sensor-dark.svg"><img src="assets/tile-Homemade_Plant_Humidity_Sensor-light.svg" alt="Homemade_Plant_Humidity_Sensor — датчик влажности почвы на ESP32" width="49%"></picture></a>
+  <a href="https://github.com/Dizel69/ECM_AND_Program"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ECM_AND_Program-dark.svg"><img src="assets/tile-ECM_AND_Program-light.svg" alt="ECM_AND_Program — учебные лабы и проекты ТвГУ" width="49%"></picture></a>
+</p>
+
+---
+
+### Стек
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Стек: Linux, Docker, Kubernetes, Ansible, Terraform, Nginx, Zabbix, Prometheus, Grafana, Python, Go, C/C++, Bash, MATLAB, Git, GitHub Actions, PostgreSQL, PyTorch, React, VS Code" width="100%"></picture>
+</p>
+
+---
+
+### Активность за неделю
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Лог активности на GitHub за последние 7 дней" width="100%"></picture>
+</p>
 
 ---
 
 ### В цифрах
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=dizel69&theme=bear&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&locale=ru" alt="GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dizel69&layout=compact&langs_count=8&theme=bear&hide_border=true&locale=ru" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=dizel69&theme=bear&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-trophy-api.vercel.app/?username=dizel69&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dizel69&bg_color=00000000&color=8B949E&line=2F81F7&point=58A6FF&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
-
----
-
-### Избранные проекты
-
-<p align="center">
-  <a href="https://github.com/Dizel69/microservice-anomaly-monitor">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=dizel69&repo=microservice-anomaly-monitor&theme=bear&hide_border=true" alt="microservice-anomaly-monitor" />
-  </a>
-  <a href="https://github.com/Dizel69/BankScoring">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=dizel69&repo=BankScoring&theme=bear&hide_border=true" alt="BankScoring" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Dizel69/University_Telegram_Sheduler">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=dizel69&repo=University_Telegram_Sheduler&theme=bear&hide_border=true" alt="University Telegram Scheduler" />
-  </a>
-  <a href="https://github.com/Dizel69/ECM_AND_Program">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=dizel69&repo=ECM_AND_Program&theme=bear&hide_border=true" alt="ECM_AND_Program" />
-  </a>
-</p>
-
-**Диссертации**
-- 🎓 **[microservice-anomaly-monitor](https://github.com/Dizel69/microservice-anomaly-monitor)** — магистерская ВКР: модель мониторинга на ML, прогноз сбоев по метрикам
-- 🏦 **[BankScoring](https://github.com/Dizel69/BankScoring)** — бакалаврский диплом: ансамбль моделей для банковского скоринга
-
-**Университет и пет-проекты**
-- 📚 **[University Telegram Scheduler](https://github.com/Dizel69/University_Telegram_Sheduler)** — прод для группы: календарь, домашка, напоминания в Telegram (FastAPI + React + Docker + Prometheus/Grafana)
-- 🌱 **[Homemade Plant Humidity Sensor](https://github.com/Dizel69/Homemade_Plant_Humidity_Sensor)** — автономный монитор влажности почвы на ESP32 (T-Display-S3)
-- 🏫 **[ECM_AND_Program](https://github.com/Dizel69/ECM_AND_Program)** — учебные лабы и проекты ТвГУ
-
-**Инфра**
-- 🏁 **[Infra-XSoft](https://github.com/Dizel69/Infra-XSoft)** — олимпиада DevOps: Terraform + Ansible (FreeIPA, GitLab, K8s, Ceph, мониторинг, Moodle, VyOS)
-- 📡 **[ansible-zabbix-agent](https://github.com/Dizel69/ansible-zabbix-agent)** — Ansible-роли для офлайн-установки Zabbix Agent
-- 🤖 **[DeepLearning](https://github.com/Dizel69/DeepLearning)** — практика по глубокому и машинному обучению
-- 🛠 **[OtherPrograms](https://github.com/Dizel69/OtherPrograms)** — эксперименты и скрипты (из них позже вынесу bash в отдельный репозиторий)
-
----
-
-### Стек
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python" height="40" alt="python" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="40" alt="go" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cpp" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40" alt="matlab" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="pytorch" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ansible" height="40" alt="ansible" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=terraform" height="40" alt="terraform" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nginx" height="40" alt="nginx" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prometheus" height="40" alt="prometheus" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=grafana" height="40" alt="grafana" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="githubactions" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgres" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode" />
-</div>
-
----
-
-### Contribution snake
 
 <p align="center">
   <picture>
@@ -147,3 +76,7 @@ DevOps-инженер и разработчик: автоматизирую ин
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Denis69r)
 [![VK](https://img.shields.io/badge/ВКонтакте-%232E87FB.svg?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/dizel69l)
+
+<p align="center">
+  <sub>Панели выше — SVG, которые раз в сутки перерисовывает <a href="scripts/generate.mjs"><code>scripts/generate.mjs</code></a> через GitHub Actions.</sub>
+</p>
