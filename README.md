@@ -54,12 +54,21 @@
 ### В цифрах
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dizel69&layout=compact&langs_count=8&theme=bear&hide_border=true&locale=ru" alt="Top Languages" />
-  <img src="https://streak-stats.demolab.com/?user=dizel69&theme=bear&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dizel69&layout=compact&langs_count=8&locale=ru&card_width=360&bg_color=161b22&title_color=e6edf3&text_color=8b949e&border_color=30363d&border_radius=12" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dizel69&layout=compact&langs_count=8&locale=ru&card_width=360&bg_color=f6f8fa&title_color=1f2328&text_color=59636e&border_color=d0d7de&border_radius=12" alt="Наиболее используемые языки" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dizel69&locale=ru&background=161b22&border=30363d&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=3fb950&sideLabels=8b949e&dates=8b949e&border_radius=12" />
+    <img src="https://streak-stats.demolab.com/?user=dizel69&locale=ru&background=f6f8fa&border=d0d7de&stroke=d0d7de&ring=1a7f37&fire=1a7f37&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1a7f37&sideLabels=59636e&dates=59636e&border_radius=12" alt="Серия вкладов на GitHub" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy-api.vercel.app/?username=dizel69&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-api.vercel.app/?username=dizel69&theme=dark_dimmed&column=5&margin-w=8&margin-h=8" />
+    <img src="https://github-profile-trophy-api.vercel.app/?username=dizel69&theme=flat&column=5&margin-w=8&margin-h=8" alt="GitHub Trophies" />
+  </picture>
 </p>
 
 <p align="center">
